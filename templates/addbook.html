@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block base %}
+
+                  <nav class="red lighten-3">
+      <div class="row">
+    <div class="nav-wrapper ">
+      <div class="col s12 m6 offset-m2">
+        <a href="{% url 'library:index' %}" class="breadcrumb">主页面</a>
+          <a href="{% url 'library:books' %}" class="breadcrumb">图书馆</a>
+        <a class="breadcrumb">添加书籍</a>
+      </div>
+    </div>
+      </div>
+  </nav>
+
+<div class="container">
+    <div class="row">
+        <div class="col s12 m8 offset-m2">
+            <div class="card hoverable grey lighten-4">
+                <div class="card-content teal-text">
+                    <span class="card-title">添加书籍</span>
+
+    <form action="{% url 'library:addbook' %}" method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <div class="card-action center">
+        <button class="waves-effect waves-light btn" name="reset" type="reset">取消</button>
+        <button class="waves-effect waves-light btn" name="submit">添加</button>
+        </div>
+    </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

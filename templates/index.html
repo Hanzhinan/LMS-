@@ -1,0 +1,103 @@
+{% extends 'base.html' %}
+
+{% block base %}
+
+  <div id="index-banner" class="parallax-container">
+    <div class="section no-pad-bot">
+      <div class="container">
+        <br><br>
+        <h1 class="header center teal-text text-lighten-2">欢迎</h1>
+        <div class="row center">
+          <h5 class="header col s12 light">馆藏万卷深如海，书写千秋短似萍。</h5>
+        </div>
+        <div class="row center">
+          <a href="{% url 'library:books' %}" id="download-button" class="btn waves-effect waves-light teal lighten-1">登录
+            <i class="material-icons right">cloud</i>
+          </a>
+          <a href="{% url 'library:signup' %}" id="download-button" class="btn waves-effect waves-light teal lighten-1">注册
+            <i class="material-icons right">send</i>
+          </a>
+        </div>
+        <br><br>
+      </div>
+    </div>
+    <div class="parallax"><img src="/static/pic/lib.jpg" alt="Unsplashed background img 1"></div>
+  </div>
+
+  <div class="container">
+    <div class="section">
+
+      <!--   Icon Section   -->
+      <div class="row">
+        <div class="col s12 m4">
+          <div class="icon-block">
+            <h2 class="center brown-text"><i class="material-icons">flash_on</i></h2>
+            <h5 class="center">专业运维</h5>
+
+            <p class="light">本馆依托规范化流程，保障图书资源与服务的持续运行。</p>
+          </div>
+        </div>
+
+        <div class="col s12 m4">
+          <div class="icon-block">
+            <h2 class="center brown-text"><i class="material-icons">group</i></h2>
+            <h5 class="center">数字平台</h5>
+
+            <p class="light">采用现代化信息架构，构建简洁而友好的数字化服务界面。以人文设计理念，提升信息检索与阅读体验。</p>
+          </div>
+        </div>
+
+        <div class="col s12 m4">
+          <div class="icon-block">
+            <h2 class="center brown-text"><i class="material-icons">settings</i></h2>
+            <h5 class="center">功能导览</h5>
+
+            <p class="light">提供清晰的功能指引与相关链接，帮助读者高效使用馆内资源。</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="parallax-container valign-wrapper">
+    <div class="section no-pad-bot">
+      <div class="container">
+        <div class="row center">
+          <h5 class="header col s12 light">温理工图书馆</h5>
+        </div>
+      </div>
+    </div>
+    <div class="parallax"><img src="/static/pic/gate2.jpg" alt="Unsplashed background img 3"></div>
+  </div>
+  <footer class="page-footer teal">
+    <div class="container">
+      <div class="row">
+        <div class="col l9 s12">
+          <h5 class="white-text">厚德浚智、循理精工</h5>
+          <p class="grey-text text-lighten-4">欢迎来到温理工图书馆，在这里拥抱知识的海洋吧。</p>
+
+
+        </div>
+        <div class="col 13 s16">
+          <h5 class="white-text">联系</h5>
+          <ul>
+            <li><a class="white-text" >QQ:3400851275</a></li>
+            <li><a class="white-text" href="tencent://message/?uin=3400851275@QQ.com&Site=&Menu=yes">QQ邮箱</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright">
+      <div class="container"><a class="brown-text text-lighten-3"></a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!--  Scripts-->
+  <script src="/static/js/jquery-3.3.1.min.js"></script>
+  <script src="/static/js/materialize.js"></script>
+  <script src="/static/js/init.js"></script>
+
+{% endblock %}
